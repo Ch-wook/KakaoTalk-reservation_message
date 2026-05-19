@@ -1,0 +1,9 @@
+supabase==2.7.4
+pywinauto==0.6.8
+pyautogui==0.9.54
+pyperclip==1.9.0
+python-dotenv==1.0.1
+Pillow>=10.0.0
+pywin32==311
+requests==2.32.3
+comtypes>=1.4.16

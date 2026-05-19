@@ -1,0 +1,21 @@
+# 환경변수 (절대 커밋 금지)
+.env
+.env.local
+.env*.local
+agent/.env
+
+# Next.js
+.next/
+out/
+build/
+
+# 의존성
+node_modules/
+
+# 로그
+agent/agent.log
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
